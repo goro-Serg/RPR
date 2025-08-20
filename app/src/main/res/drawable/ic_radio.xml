@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Фон иконки -->
+    <path
+        android:fillColor="#FF2196F3"
+        android:pathData="M0,0h108v108h-108z"/>
+    
+    <!-- Основной корпус радиоприемника -->
+    <path
+        android:fillColor="#FF1976D2"
+        android:pathData="M20,25C20,20 25,15 30,15C35,15 40,20 40,25C40,30 35,35 30,35C25,35 20,30 20,25Z"/>
+    
+    <!-- Динамик -->
+    <path
+        android:fillColor="#FF0D47A1"
+        android:pathData="M25,25C25,23.5 26.5,22 28,22C29.5,22 31,23.5 31,25C31,26.5 29.5,28 28,28C26.5,28 25,26.5 25,25Z"/>
+    
+    <!-- Центр динамика -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,25C27,24.5 27.5,24 28,24C28.5,24 29,24.5 29,25C29,25.5 28.5,26 28,26C27.5,26 27,25.5 27,25Z"/>
+    
+    <!-- Антенна -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M30,15L30,10"/>
+    
+    <!-- Верх антенны -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M30,10L33,13M30,10L27,13"/>
+    
+    <!-- Кнопки управления -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,20L38,20L38,23L35,23Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,24L38,24L38,27L35,27Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,28L38,28L38,31L35,31Z"/>
+    
+    <!-- Дисплей -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M15,20L35,20L35,30L15,30Z"/>
+    
+    <!-- Линии на дисплее -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M18,22L32,22"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M18,25L28,25"/>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M18,28L25,28"/>
+</vector>

@@ -1,0 +1,46 @@
+Categories:
+  - Multimedia
+  - Internet
+License: GPL-3.0-or-later
+WebSite: https://github.com/goro-Serg/RPR
+SourceCode: https://github.com/goro-Serg/RPR
+IssueTracker: https://github.com/goro-Serg/RPR/issues
+Changelog: https://github.com/yourusername/RPR/blob/main/CHANGELOG.md
+
+AutoName: RPR - Radio Player Recorder
+Name: RPR - Radio Player Recorder
+Summary: Internet radio player with recording capabilities
+Description: |
+  RPR is a feature-rich internet radio player that allows you to:
+  
+  * Stream internet radio stations
+  * Record radio broadcasts
+  * Control volume and playback
+  * Add custom radio stations
+  * Save favorite stations
+  
+  Features:
+  - Clean, modern Material Design interface
+  - Background playback service
+  - Volume control slider
+  - Recording functionality
+  - Station management (add/remove)
+  - Persistent station list
+  
+  Perfect for music lovers who want to discover and record internet radio content.
+
+RepoType: git
+Repo: https://github.com/goro-Serg/RPR
+
+Builds:
+  - versionName: '1.1'
+    versionCode: 2
+    commit: v1.1
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.1'
+CurrentVersionCode: 2
